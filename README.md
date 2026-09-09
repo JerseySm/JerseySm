@@ -25,7 +25,7 @@ Me especializo en convertir procesos manuales repetitivos en scripts que corren 
 Colección de automatizaciones para el ciclo de suspensión de servicios en telecomunicaciones:
 
 - **OP Validator** — Clasifica 8.000+ cuentas por tipología cruzando múltiples fuentes de datos
-- **NPI DirecTVGO Deactivator** — Desactivación masiva de OTTs via API REST
+- **Cuentas  Deactivator** — Desactivación masiva de OTTs via API REST
 - **ANS Calculator** — Reporte de cumplimiento de SLA ajustando horarios hábiles y festivos colombianos
 
 ---
